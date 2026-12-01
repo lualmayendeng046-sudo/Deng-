@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Specification Table with Hours and Marks</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            margin: 20px;
+            background-color: white;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 3px;
+            border: 2px solid black;
+        }
+
+        th, td {
+            border: 2px solid black;
+            padding: 7px 5px;
+            font-size: 18px;
+            background-color: gray;
+        }
+
+        th {
+            text-align: center;
+            background: greenyellowfl;
+        }
+
+        td {
+            text-align: center;
+        }
+
+        .unit-title {
+            text-align: left;
+        }
+
+        .total {
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                margin: 5px;
+            }
+
+            th, td {
+                font-size: 12px;
+                padding: 5px 2px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Specification Table with Hours and Marks</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th rowspan="2">Unit No.</th>
+                <th rowspan="2">Unit Title</th>
+                <th rowspan="2">Teaching Hours</th>
+                <th colspan="4">Distribution of Theory Marks</th>
+            </tr>
+
+            <tr>
+                <th>CAT1</th>
+                <th>CAT2</th>
+                <th>EXAM</th>
+                <th>Total Marks</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>I</td>
+                <td class="unit-title">Internet Technology & Web design</td>
+                <td>2</td>
+                <td>4</td>
+                <td>4</td>
+                <td>0</td>
+                <td>8</td>
+            </tr>
+
+            <tr>
+                <td>II</td>
+                <td class="unit-title">Programming Fundamentals</td>
+                <td>6</td>
+                <td>0</td>
+                <td>2</td>
+                <td>6</td>
+                <td>8</td>
+            </tr>
+
+            <tr>
+                <td>III</td>
+                <td class="unit-title">Advanced Databases</td>
+                <td>6</td>
+                <td>4</td>
+                <td>8</td>
+                <td>0</td>
+                <td>12</td>
+            </tr>
+
+            <tr>
+                <td>IV</td>
+                <td class="unit-title">Scripting Languages</td>
+                <td>8</td>
+                <td>2</td>
+                <td>4</td>
+                <td>8</td>
+                <td>14</td>
+            </tr>
+
+            <tr>
+                <td>V</td>
+                <td class="unit-title">Database Languages</td>
+                <td>10</td>
+                <td>4</td>
+                <td>4</td>
+                <td>6</td>
+                <td>14</td>
+            </tr>
+
+            <tr>
+                <td>VI</td>
+                <td class="unit-title">Accessing database with ASP & ADO</td>
+                <td>10</td>
+                <td>4</td>
+                <td>4</td>
+                <td>6</td>
+                <td>14</td>
+            </tr>
+
+            <tr class="total">
+                <td></td>
+                <td>Total</td>
+                <td>42</td>
+                <td>18</td>
+                <td>26</td>
+                <td>26</td>
+                <td>70</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

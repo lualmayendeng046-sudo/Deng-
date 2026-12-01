@@ -1,0 +1,17 @@
+p{
+    font-family: monospace;
+    font-size: 10px;
+}
+
+table{
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 250px;
+    height: 150px;
+}
+nav a:hover{
+    background: green;
+    border-radius: 5px;
+    box-shadow: yellowgreen;
+    align-content: top right;
+}

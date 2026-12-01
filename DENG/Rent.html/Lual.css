@@ -1,0 +1,59 @@
+body{
+    background-color: gray;
+    justify-content: center;
+    align-items: center;
+}
+
+nav{
+    background-image: url(hostel.jpg);
+    margin: 20px;
+    justify-content: top left;
+    padding: 2px 3px;
+    gap: 30px;
+    align-items: center;
+    align-content: top left;
+    height: 300px;
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: brightness(5px);
+    transform: scale(1.0);
+
+}
+
+nav a{
+    background-color: rgb(0, 132, 255);
+    color: black;
+    text-decoration: none;
+    padding: 15px 15px;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 5px;
+    box-shadow: red 1px 1px 10px;
+    height: 10px;
+    align-items: top right;
+}
+
+nav a:hover{
+    background-color: green;
+}
+
+section{
+    background-color: orange;
+    padding: 5px;
+    margin: 50px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+section:hover{
+    background-color: white;
+}
+
+hr{
+    border: 1px solid black;
+    height: 2px;
+    background-color: skyblue;
+    width: 100;
+}
